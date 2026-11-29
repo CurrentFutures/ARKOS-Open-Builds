@@ -39,6 +39,14 @@ node make-pdf.js sand-build-guide.html sand-build-guide.pdf
 - `test_plate.py` checks the kitchen-table plate sound (`software/plate.py`) without a sound card.
 - `test_meter.py` checks the meter in `builds/the-sand-table/software/` against a fake model server.
 
+## The Float
+
+The build book (`builds/the-float/the-float-build-book.html`) holds the interactive model and is edited directly. Its PDF is printed from a print version with renders in place of the model, so make the same text change in `float/the-float-build-book-print.html`, then:
+
+```bash
+node float/make-book-pdf.js
+```
+
 ## The Lantern, glass block version
 
 ```bash
