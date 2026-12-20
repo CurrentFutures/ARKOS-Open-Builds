@@ -38,9 +38,9 @@ Every build folder follows the same layout ([template](builds/_template/README.m
 ## Use it, build it, tell us
 
 - Build something from here? Open a [build report](../../issues/new?template=build-report.md). Failures are as useful as successes.
-- Found a problem or a better way? Open an issue or a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
+- Found a problem or a better way? Open an issue. See [CONTRIBUTING.md](CONTRIBUTING.md).
 - Want to change a model or regenerate a guide? The scripts are in [tools/](tools/README.md).
 
 ## Free to use
 
-Everything here is given away under [CC0](LICENSE): copy it, change it, build it, sell it. No permission or credit needed, though credit is always welcome. These are experiments, provided as-is; read each build's safety notes.
+Everything here is given away under [CC0](LICENSE): copy it, change it, build it, sell it. Please give us credit if used publicly. These are experiments, provided as-is; read each build's safety notes.
